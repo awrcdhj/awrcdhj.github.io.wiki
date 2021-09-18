@@ -1,1 +1,1 @@
-www.awrcdhj.github.io
+[https://www.awrcdhj.github.io](https://cname.vercel-dns.com)
