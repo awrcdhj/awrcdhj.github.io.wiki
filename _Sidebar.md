@@ -1,1 +1,1 @@
-cname.vercel-dns.com
+https://cname.vercel-dns.com
