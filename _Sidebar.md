@@ -1,1 +1,1 @@
-https://cname.vercel-dns.com
+[https://cname.vercel-dns.com](https://github.com/awrcdhj/username.github.io/raw/Surge4/Dns.js)
