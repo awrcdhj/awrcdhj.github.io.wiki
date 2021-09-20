@@ -1,1 +1,1 @@
-ProxyHTTPS = http, 127.0.0.1, 443 ,username=443, password=Allow-other-interfaces-access=true, tls=true //http,127.0.0.1,80,username=443, password=Allow-other-interfaces-access=true
+ProxyHTTPS=http,127.0.0.1,443,username=443,password=always-use-connect=true, tls=true //http,127.0.0.1,80,username=443, password=always-use-connect=true
