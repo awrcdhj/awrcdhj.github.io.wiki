@@ -1,1 +1,1 @@
-http://240.0.0.1:16384
+localhost=127.0.0.1,80,username=941877427@qq.com，password =Cl951129，allow-thirdparty-access=true
