@@ -1,1 +1,1 @@
-localhost=127.0.0.1,80,protocol= http,transmission-mode=none,username=941877427@qq.com，password =Cl951129，allow-thirdparty-access=true
+localhost=127.0.0.1,80,protocol= http,transmission-mode=none,username=941877427@qq.com，password =Cl951129
